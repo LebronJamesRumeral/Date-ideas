@@ -1,11 +1,9 @@
-const CACHE_NAME = 'date-ideas-v1'
+const CACHE_NAME = 'date-ideas-v2'
 const PRECACHE_ASSETS = [
   '/',
   '/manifest.webmanifest',
   '/icon.svg',
-  '/apple-icon.png',
-  '/icon-light-32x32.png',
-  '/icon-dark-32x32.png',
+  '/og-image.svg',
 ]
 
 self.addEventListener('install', event => {

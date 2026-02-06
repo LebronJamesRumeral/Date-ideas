@@ -13,36 +13,14 @@ export default function manifest(): MetadataRoute.Manifest {
     icons: [
       {
         src: '/icon.svg',
-        sizes: 'any',
+        sizes: '48x48 72x72 96x96 128x128 192x192 256x256 384x384 512x512',
         type: 'image/svg+xml',
         purpose: 'any',
       },
       {
-        src: '/apple-icon.png',
+        src: '/icon.svg',
         sizes: '180x180',
-        type: 'image/png',
-      },
-      {
-        src: '/icon.svg',
-        sizes: '192x192',
         type: 'image/svg+xml',
-        purpose: 'any maskable',
-      },
-      {
-        src: '/icon.svg',
-        sizes: '512x512',
-        type: 'image/svg+xml',
-        purpose: 'any maskable',
-      },
-      {
-        src: '/icon-light-32x32.png',
-        sizes: '32x32',
-        type: 'image/png',
-      },
-      {
-        src: '/icon-dark-32x32.png',
-        sizes: '32x32',
-        type: 'image/png',
       },
     ],
   }
